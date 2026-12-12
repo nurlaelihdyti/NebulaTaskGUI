@@ -4,11 +4,6 @@ import java.awt.geom.AffineTransform;
 import java.awt.geom.Ellipse2D;
 import java.util.Random;
 
-/**
- * INTERMEDIATE CONTAINER (custom JPanel): header animasi.
- * Isi: bintang berkelap-kelip, bintang jatuh, planet dengan cincin & bulan yang mengorbit,
- * serta judul yang melayang naik-turun. Digerakkan oleh javax.swing.Timer.
- */
 public class StarfieldPanel extends JPanel {
     private static final int STAR_COUNT = 110;
 
