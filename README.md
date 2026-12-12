@@ -41,7 +41,8 @@ tombol yang menyala saat di-hover, dan progress bar yang bergerak halus.
 | Class | Lokasi | Fungsi |
 |---|---|---|
 | `JFrame` | `Main extends JFrame` | Jendela utama aplikasi. Dipakai `setTitle`, `setSize`, `setLocationRelativeTo(null)`, dan `DO_NOTHING_ON_CLOSE` agar penutupan bisa dikonfirmasi lewat `WindowAdapter`. |
-| `JOptionPane` | `Main.windowClosing` | Dialog konfirmasi saat menutup aplikasi. |
+
+> **Catatan:** `JOptionPane` juga dipakai di `Main.windowClosing` sebagai dialog konfirmasi saat menutup aplikasi. `JOptionPane` merupakan komponen dialog pendukung (bukan top-level container), karena di dalamnya dialog dibuat secara otomatis dengan `JDialog`.
 
 ### 2. Intermediate Container
 | Class | Lokasi | Fungsi |
@@ -93,7 +94,7 @@ tombol yang menyala saat di-hover, dan progress bar yang bergerak halus.
 
 ## 🗂️ Struktur Project
 ```
-nebula-task/
+NebulaTaskGUI/
 ├── assets/banner.svg         # banner animasi README
 ├── docs/                     # screenshot aplikasi
 ├── src/
@@ -111,7 +112,7 @@ Pastikan **JDK 11+** sudah terpasang.
 
 ```bash
 git clone https://github.com/nurlaelihdyti/NebulaTaskGUI
-cd Nurlaeli Hidayati - nurlaelihdyti/NebulaTaskGUI
+cd NebulaTaskGUI
 
 # Linux / macOS
 ./run.sh
