@@ -11,16 +11,6 @@ import java.text.SimpleDateFormat;
 import java.util.Date;
 import java.util.Locale;
 
-/**
- * NEBULA TASK - Eksplorasi GUI Java Swing (PBO).
- *
- * 1. Top-level Container   : JFrame (Main extends JFrame)
- * 2. Intermediate Container: JPanel, JScrollPane (+ custom StarfieldPanel)
- * 3. Atomic Component      : JLabel, JTextField, JComboBox, JCheckBox, JButton, JList, JProgressBar
- * 4. Layout Classes        : BorderLayout, GridBagLayout, GridLayout, FlowLayout, BoxLayout, CardLayout
- * 5. Event Listener        : ActionListener, ItemListener, ListSelectionListener, DocumentListener,
- *                            MouseAdapter, KeyAdapter, WindowAdapter
- */
 public class Main extends JFrame {
 
     // ===== Palet warna =====
@@ -90,9 +80,9 @@ public class Main extends JFrame {
         refreshStats();
     }
 
-    // ============================================================
-    //  PEMBENTUK UI
-    // ============================================================
+    // ================
+    //   PEMBENTUK UI
+    // ================
 
     /** Panel form (kiri) memakai GridBagLayout. */
     private JPanel buildForm() {
@@ -257,9 +247,9 @@ public class Main extends JFrame {
         return p;
     }
 
-    // ============================================================
-    //  EVENT LISTENER
-    // ============================================================
+    // =================
+    //   EVENT LISTENER
+    // =================
     private void registerListeners() {
 
         // ActionListener: tekan Enter pada JTextField
@@ -331,9 +321,9 @@ public class Main extends JFrame {
         });
     }
 
-    // ============================================================
-    //  LOGIKA
-    // ============================================================
+    // ==========
+    //   LOGIKA
+    // ==========
     private void addTask() {
         String t = input.getText().trim();
         if (t.isEmpty()) {
@@ -401,9 +391,9 @@ public class Main extends JFrame {
         t.start();
     }
 
-    // ============================================================
+    // =================
     //  HELPER STYLING
-    // ============================================================
+    // =================
     private static JPanel roundedPanel(LayoutManager lm) {
         JPanel p = new JPanel(lm) {
             @Override protected void paintComponent(Graphics g) {
