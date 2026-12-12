@@ -111,7 +111,7 @@ Pastikan **JDK 11+** sudah terpasang.
 
 ```bash
 git clone https://github.com/nurlaelihdyti/NebulaTaskGUI
-cd Nurlaeli Hidayati- nurlaelihdyti/nebula-task-gui-java
+cd Nurlaeli Hidayati - nurlaelihdyti/NebulaTaskGUI
 
 # Linux / macOS
 ./run.sh
