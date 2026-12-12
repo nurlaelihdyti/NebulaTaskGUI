@@ -3,10 +3,6 @@ import java.awt.*;
 import java.awt.event.MouseAdapter;
 import java.awt.event.MouseEvent;
 
-/**
- * ATOMIC COMPONENT (custom): JButton dengan gradient dan efek glow animasi saat di-hover.
- * Event Adapter yang dipakai: MouseAdapter (mouseEntered & mouseExited).
- */
 public class GlowButton extends JButton {
     private final Color c1;
     private final Color c2;
