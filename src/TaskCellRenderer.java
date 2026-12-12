@@ -1,10 +1,6 @@
 import javax.swing.*;
 import java.awt.*;
 
-/**
- * Custom renderer untuk JList: setiap tugas tampil sebagai kartu bergaya neon.
- * Implementasi interface: ListCellRenderer&lt;Task&gt;.
- */
 public class TaskCellRenderer extends JPanel implements ListCellRenderer<Task> {
     private final JLabel icon = new JLabel();
     private final JLabel title = new JLabel();
